@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CTN - Culture et techniques avancées du numérique</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          sans-serif;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-100 text-slate-900">
+    <!-- WRAPPER -->
+    <div class="min-h-screen flex flex-col">
+      <!-- HEADER / HERO -->
+      <header
+        class="bg-gradient-to-br from-emerald-300 via-emerald-400 to-sky-900 text-slate-900"
+      >
+        <div class="max-w-6xl mx-auto px-4 py-8 md:py-10 flex flex-col gap-6">
+          <div
+            class="flex flex-col md:flex-row items-center justify-between gap-6"
+          >
+            <div
+              class="flex items-center gap-4 bg-black/10 rounded-2xl px-5 py-3 shadow-lg border border-white/40"
+            >
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/0/05/Logo_ofppt.png"
+                alt="Logo OFPPT"
+                class="w-16 h-16 rounded-xl bg-white shadow-lg p-2 border border-white/60"
+              />
+              <div>
+                <p class="text-xs uppercase tracking-[0.2em] text-white/90">
+                  Soft Skills - 2e année
+                </p>
+                <p class="text-sm font-semibold text-white">
+                  EGTSA206 - Culture et techniques avancées du numérique
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="text-sm text-slate-900 bg-white/20 rounded-xl px-4 py-3 shadow-sm"
+            >
+              <p class="font-semibold">Objectifs du module</p>
+              <ul class="list-disc ml-4 text-[13px] space-y-1">
+                <li>Comprendre les bases de la programmation</li>
+                <li>Manipuler les données avec Excel</li>
+                <li>
+                  Protéger les données personnelles et sa vie privée en ligne
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-[2fr,1.5fr] gap-8 items-center">
+            <div>
+              <h1
+                class="text-3xl md:text-4xl font-extrabold tracking-tight mb-3"
+              >
+                Culture et techniques avancées du numérique
+              </h1>
+              <p class="text-lg md:text-xl text-slate-900/90 mb-4">
+                Fiche cours en ligne pour réviser facilement les notions du
+                module CTN et préparer les examens écrits.
+              </p>
+              <div class="flex flex-wrap gap-2 text-xs">
+                <span
+                  class="px-3 py-1 rounded-full bg-white/80 text-slate-900 font-medium"
+                >
+                  Algorithmes et programmation
+                </span>
+                <span
+                  class="px-3 py-1 rounded-full bg-white/80 text-slate-900 font-medium"
+                >
+                  Excel et gestion de données
+                </span>
+                <span
+                  class="px-3 py-1 rounded-full bg-white/80 text-slate-900 font-medium"
+                >
+                  Sécurité et identité numérique
+                </span>
+              </div>
+            </div>
+
+            <div
+              class="bg-white/90 rounded-2xl p-4 shadow-xl border border-slate-100"
+            >
+              <h2 class="text-sm font-semibold text-slate-700 mb-3">
+                Plan du module CTN
+              </h2>
+              <ol class="space-y-2 text-sm text-slate-800">
+                <li>
+                  <span class="font-semibold text-emerald-700">Partie 1.</span>
+                  Découvrir les notions de base de la programmation
+                </li>
+                <li>
+                  <span class="font-semibold text-emerald-700">Partie 2.</span>
+                  Manipuler les données avec Microsoft Excel
+                </li>
+                <li>
+                  <span class="font-semibold text-emerald-700">Partie 3.</span>
+                  Protéger les données personnelles et la vie privée
+                </li>
+              </ol>
+              <p class="mt-4 text-xs text-slate-500 italic">
+                Tous les contenus sont pensés pour la théorie et les questions
+                de contrôle ou d examen.
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN CONTENT -->
+      <main class="flex-1">
+        <div
+          class="max-w-6xl mx-auto px-4 py-10 md:py-12 space-y-10 md:space-y-14"
+        >
+          <!-- TABLE OF CONTENTS -->
+          <section
+            class="bg-white rounded-2xl shadow-md border border-slate-100 p-5 md:p-6"
+          >
+            <h2 class="text-xl font-bold mb-3 text-slate-800">
+              Navigation rapide dans le cours
+            </h2>
+            <div class="grid md:grid-cols-3 gap-4 text-sm">
+              <a
+                href="#partie1"
+                class="group border border-emerald-100 rounded-xl p-4 hover:bg-emerald-50 transition"
+              >
+                <p
+                  class="text-xs uppercase tracking-[0.2em] text-emerald-600 mb-1"
+                >
+                  Partie 1
+                </p>
+                <p class="font-semibold mb-1">Bases de la programmation</p>
+                <p class="text-slate-600 text-xs">
+                  Algorithmes, binaire, types, structures, tableaux.
+                </p>
+              </a>
+              <a
+                href="#partie2"
+                class="group border border-sky-100 rounded-xl p-4 hover:bg-sky-50 transition"
+              >
+                <p class="text-xs uppercase tracking-[0.2em] text-sky-600 mb-1">
+                  Partie 2
+                </p>
+                <p class="font-semibold mb-1">Excel et gestion de données</p>
+                <p class="text-slate-600 text-xs">
+                  Vocabulaire, formules, références, tri, filtres, graphiques.
+                </p>
+              </a>
+              <a
+                href="#partie3"
+                class="group border border-amber-100 rounded-xl p-4 hover:bg-amber-50 transition"
+              >
+                <p
+                  class="text-xs uppercase tracking-[0.2em] text-amber-600 mb-1"
+                >
+                  Partie 3
+                </p>
+                <p class="font-semibold mb-1">Sécurité et identité numérique</p>
+                <p class="text-slate-600 text-xs">
+                  Mots de passe, traces, e-réputation, attaques, sauvegarde.
+                </p>
+              </a>
+            </div>
+          </section>
+
+          <!-- PARTIE 1: PROGRAMMATION -->
+          <section id="partie1" class="space-y-8">
+            <div class="flex items-center justify-between gap-4 flex-wrap">
+              <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800">
+                Partie 1 · Découvrir les notions de base de la programmation
+              </h2>
+              <span
+                class="text-xs px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 font-semibold"
+              >
+                Algorithmes et logique
+              </span>
+            </div>
+
+            <!-- Algorithme -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                1. Rôle des algorithmes en informatique
+              </h3>
+              <p class="text-sm md:text-base text-slate-700">
+                Un <b>algorithme</b> est une suite finie et ordonnée d étapes
+                qui permettent de résoudre un problème. En informatique, il
+                décrit <b>comment</b> l ordinateur doit traiter les données pour
+                passer de l entrée à la sortie.
+                :contentReference[oaicite:0]{index=0}
+              </p>
+              <div class="grid md:grid-cols-2 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Vocabulaire important
+                  </p>
+                  <ul class="list-disc ml-5 space-y-1 text-slate-700">
+                    <li><b>Input</b> (entrée) : données de départ.</li>
+                    <li><b>Output</b> (sortie) : résultat final.</li>
+                    <li><b>Instruction</b> : action simple à réaliser.</li>
+                    <li>
+                      <b>Programme</b> : algorithme traduit dans un langage de
+                      programmation.
+                    </li>
+                  </ul>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="text-xs font-semibold text-slate-700 mb-1">
+                    Exemple type de question d examen
+                  </p>
+                  <ul class="list-disc ml-4 text-xs space-y-1 text-slate-700">
+                    <li>Donner une définition simple d un algorithme.</li>
+                    <li>
+                      Citer les trois grandes étapes pour passer d un problème à
+                      un programme exécutable.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div
+                class="mt-3 text-xs md:text-sm bg-emerald-50 border border-emerald-100 rounded-xl p-3"
+              >
+                <p class="font-semibold text-emerald-800">
+                  Schéma à retenir pour l écrit :
+                </p>
+                <p class="mt-1">
+                  Problème → Algorithme (en langage naturel ou pseudo code) →
+                  Programme (en C, Java, Python, etc.) → Compilation en binaire
+                  → Exécution par l ordinateur.
+                </p>
+              </div>
+            </div>
+
+            <!-- Binaire, bit, octet, ASCII -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                2. Binaire, bits, octets et code ASCII
+              </h3>
+              <p class="text-sm md:text-base text-slate-700">
+                Un ordinateur ne comprend que les <b>0</b> et <b>1</b>. Tout est
+                représenté en <b>langage binaire</b>.
+                :contentReference[oaicite:1]{index=1}
+              </p>
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div class="space-y-1">
+                  <p class="font-semibold">Bit</p>
+                  <p class="text-slate-700">
+                    Le <b>bit</b> est la plus petite unité d information. Il
+                    vaut soit 0 soit 1. On peut le comparer à vrai/faux ou
+                    on/off.
+                  </p>
+                </div>
+                <div class="space-y-1">
+                  <p class="font-semibold">Octet</p>
+                  <p class="text-slate-700">
+                    Un <b>octet</b> est un ensemble de <b>8 bits</b>. Beaucoup
+                    de valeurs (lettres, chiffres) sont codées sur 1 octet.
+                  </p>
+                </div>
+                <div class="space-y-1">
+                  <p class="font-semibold">Code ASCII</p>
+                  <p class="text-slate-700">
+                    L <b>ASCII</b> associe à chaque caractère (A, B, 0, 1, !,
+                    etc.) un nombre qui sera stocké en binaire dans l
+                    ordinateur.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="mt-3 grid md:grid-cols-[1.3fr,1.7fr] gap-4 text-xs md:text-sm"
+              >
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Exemples de conversion décimal → binaire
+                  </p>
+                  <ul class="grid grid-cols-2 gap-x-4 gap-y-1 text-slate-700">
+                    <li>0 → 0</li>
+                    <li>1 → 1</li>
+                    <li>2 → 10</li>
+                    <li>3 → 11</li>
+                    <li>4 → 100</li>
+                    <li>5 → 101</li>
+                    <li>6 → 110</li>
+                    <li>7 → 111</li>
+                    <li>8 → 1000</li>
+                    <li>9 → 1001</li>
+                    <li>10 → 1010</li>
+                  </ul>
+                </div>
+                <div class="bg-amber-50 border border-amber-100 rounded-xl p-3">
+                  <p class="font-semibold text-amber-800 mb-1">
+                    Questions possibles à l écrit
+                  </p>
+                  <ul class="list-disc ml-4 space-y-1 text-slate-800">
+                    <li>Définir un bit et un octet.</li>
+                    <li>
+                      Donner deux exemples de nombres décimaux avec leur
+                      équivalent binaire.
+                    </li>
+                    <li>Expliquer à quoi sert le code ASCII.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Types de données et structure d un algorithme -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                3. Structure d un algorithme et types de données
+              </h3>
+              <div class="grid md:grid-cols-2 gap-5 text-sm md:text-[15px]">
+                <div class="space-y-2">
+                  <p class="font-semibold text-slate-800">Structure générale</p>
+                  <pre
+                    class="bg-slate-50 rounded-xl p-3 text-xs md:text-sm overflow-x-auto border border-slate-100"
+                  ><code>Algorithme nomAlgorithme
+  // Déclaration des variables
+
+Début
+  // Liste des instructions
+Fin</code></pre>
+                  <p class="text-slate-700">
+                    Un algorithme a donc un <b>en tête</b> et un <b>corps</b>.
+                    Le corps contient la déclaration des variables puis la suite
+                    des instructions. :contentReference[oaicite:2]{index=2}
+                  </p>
+                </div>
+                <div class="space-y-2">
+                  <p class="font-semibold text-slate-800">
+                    Types simples usuels
+                  </p>
+                  <ul class="list-disc ml-5 space-y-1 text-slate-700">
+                    <li>
+                      <b>Entier</b> : nombres entiers (0, 1, 2, -3, etc.).
+                    </li>
+                    <li><b>Réel</b> : nombres décimaux (3,14 0,5, etc.).</li>
+                    <li><b>Booléen</b> : valeurs logiques (vrai ou faux).</li>
+                    <li><b>Caractère</b> : une lettre ou un symbole.</li>
+                    <li><b>Chaîne</b> : suite de caractères (texte).</li>
+                  </ul>
+                  <p
+                    class="text-xs mt-2 bg-emerald-50 border border-emerald-100 rounded-lg p-2"
+                  >
+                    En examen, on peut te demander de
+                    <b>classer des valeurs</b> par type (exemple : "Vrai", 23,
+                    3,14, "Bonjour").
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Structures de contrôle -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                4. Les principales structures de contrôle
+              </h3>
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800">
+                    Structures conditionnelles
+                  </p>
+                  <pre class="mt-2 text-xs"><code>Si condition Alors
+  Actions si vrai
+Sinon
+  Actions si faux
+Fin Si</code></pre>
+                  <p class="mt-2 text-xs text-slate-700">
+                    Permet de prendre une décision en fonction d une condition.
+                  </p>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800">
+                    Répétitives (boucles)
+                  </p>
+                  <pre class="mt-2 text-xs"><code>Tant que condition Faire
+  Actions
+Fin Tant que
+
+Pour i = 1 à n Faire
+  Actions
+Fin Pour</code></pre>
+                  <p class="mt-2 text-xs text-slate-700">
+                    Permet de répéter un bloc d instructions plusieurs fois.
+                    :contentReference[oaicite:3]{index=3}
+                  </p>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800">
+                    Structures à choix multiple
+                  </p>
+                  <pre class="mt-2 text-xs"><code>Selon x
+  Cas 1 : Action 1
+  Cas 2 : Action 2
+  ...
+  Défaut : Autre action
+Fin Selon</code></pre>
+                  <p class="mt-2 text-xs text-slate-700">
+                    Utilisée quand il y a plusieurs cas possibles à traiter
+                    suivant une valeur.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tableaux -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                5. Tableaux à une dimension (types complexes)
+              </h3>
+              <p class="text-sm md:text-base text-slate-700">
+                Un <b>tableau</b> est une variable qui contient plusieurs
+                valeurs du même type. On parle de <b>variable indicée</b>.
+                :contentReference[oaicite:4]{index=4}
+              </p>
+              <div class="grid md:grid-cols-2 gap-5 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Déclaration (pseudo code)
+                  </p>
+                  <pre
+                    class="bg-slate-50 rounded-xl p-3 text-xs border border-slate-100"
+                  ><code>Variable notes : Entier[30]</code></pre>
+                  <p class="mt-2 text-slate-700">
+                    Ici, <code>notes</code> est un tableau d entiers pouvant
+                    contenir 30 valeurs.
+                  </p>
+                  <p class="mt-2 text-xs text-slate-700">
+                    On accède aux éléments par un <b>indice</b> :
+                    <code>notes[1]</code>, <code>notes[2]</code>, etc.
+                  </p>
+                </div>
+                <div
+                  class="bg-amber-50 rounded-xl p-3 border border-amber-100 text-xs"
+                >
+                  <p class="font-semibold text-amber-800 mb-1">
+                    Questions probables à l examen
+                  </p>
+                  <ul class="list-disc ml-4 space-y-1 text-slate-800">
+                    <li>Définir ce qu est un tableau unidimensionnel.</li>
+                    <li>
+                      Donner un exemple de déclaration de tableau de 10 réels.
+                    </li>
+                    <li>Expliquer le rôle de l indice dans un tableau.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PARTIE 2: EXCEL -->
+          <section id="partie2" class="space-y-8">
+            <div class="flex items-center justify-between gap-4 flex-wrap mt-4">
+              <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800">
+                Partie 2 · Manipuler les données avec Microsoft Excel
+              </h2>
+              <span
+                class="text-xs px-3 py-1 rounded-full bg-sky-100 text-sky-700 font-semibold"
+              >
+                Tableur et calcul
+              </span>
+            </div>
+
+            <!-- Vocabulaire Excel -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-4"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                1. Vocabulaire de base du tableur Excel
+              </h3>
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800">Classeur</p>
+                  <p class="text-slate-700">
+                    Fichier Excel complet (<code>.xlsx</code>). Il contient
+                    plusieurs feuilles. :contentReference[oaicite:5]{index=5}
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800">Feuille de calcul</p>
+                  <p class="text-slate-700">
+                    Grille de lignes et de colonnes, visible à l écran. Chaque
+                    feuille a un onglet en bas.
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800">Tableau</p>
+                  <p class="text-slate-700">
+                    Ensemble structuré de cellules avec une ligne d en tête et
+                    souvent des filtres.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800">Ligne</p>
+                  <p class="text-slate-700">
+                    Ensemble de cellules horizontales. Numérotée 1, 2, 3, etc.
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800">Colonne</p>
+                  <p class="text-slate-700">
+                    Ensemble de cellules verticales. Nommée A, B, C, etc.
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800">
+                    Cellule et référence
+                  </p>
+                  <p class="text-slate-700">
+                    Intersection ligne colonne. Sa référence est par exemple
+                    <code>A1</code>, <code>C5</code>.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grid md:grid-cols-2 gap-4 text-xs md:text-sm">
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Valeur d une cellule
+                  </p>
+                  <p class="text-slate-700">
+                    Une cellule peut contenir du <b>texte</b>, des
+                    <b>nombres</b>, des <b>formules</b> ou une combinaison de
+                    ces éléments.
+                  </p>
+                </div>
+                <div
+                  class="bg-emerald-50 rounded-xl p-3 border border-emerald-100"
+                >
+                  <p class="font-semibold text-emerald-800 mb-1">
+                    Questions typiques
+                  </p>
+                  <ul class="list-disc ml-4 space-y-1 text-slate-800">
+                    <li>Définir ce qu est un classeur et une feuille.</li>
+                    <li>Donner un exemple de référence de cellule.</li>
+                    <li>
+                      Expliquer ce qu est une formule de calcul dans Excel.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Formules et fonctions -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                2. Formules et fonctions de base
+              </h3>
+              <p class="text-sm md:text-base text-slate-700">
+                Une <b>formule</b> commence toujours par le signe
+                <code>=</code> et peut utiliser des constantes, des références
+                de cellules et des opérateurs (+, -, *, /, ^).
+                :contentReference[oaicite:6]{index=6}
+              </p>
+              <div class="grid md:grid-cols-2 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Formules arithmétiques simples
+                  </p>
+                  <pre
+                    class="bg-slate-50 rounded-xl p-3 text-xs border border-slate-100"
+                  ><code>=A1 + B1
+=A1 - B1
+=A1 * B1
+=A1 / B1
+=(A1 + B1) / 2</code></pre>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Fonctions fréquentes
+                  </p>
+                  <pre
+                    class="bg-slate-50 rounded-xl p-3 text-xs border border-slate-100"
+                  ><code>=SOMME(A1:A10)
+=MOYENNE(B2:B6)
+=MAX(C1:C20)
+=MIN(C1:C20)</code></pre>
+                  <p class="mt-2 text-xs text-slate-700">
+                    Syntaxe générale : <code>=NOM_FONCTION(plage)</code>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Références relatives et absolues -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                3. Références relatives et absolues
+              </h3>
+              <p class="text-sm md:text-base text-slate-700">
+                La <b>référence</b> d une cellule est son adresse (A1, B6,
+                etc.). Il existe deux types à connaître pour les examens.
+                :contentReference[oaicite:7]{index=7}
+              </p>
+              <div class="grid md:grid-cols-2 gap-4 text-sm">
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Référence relative
+                  </p>
+                  <p class="text-slate-700 mb-2">
+                    Exemple : <code>A1</code>. Lorsqu on copie la formule, la
+                    référence bouge en fonction de la position.
+                  </p>
+                  <pre class="text-xs"><code>=A1 * 2</code></pre>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Référence absolue
+                  </p>
+                  <p class="text-slate-700 mb-2">
+                    Exemple : <code>$A$1</code>. La référence reste fixe même si
+                    on recopie la formule.
+                  </p>
+                  <pre class="text-xs"><code>=B2 * $A$1</code></pre>
+                </div>
+              </div>
+              <div
+                class="mt-2 text-xs bg-amber-50 border border-amber-100 rounded-xl p-3"
+              >
+                <p class="font-semibold text-amber-800 mb-1">
+                  Question classique
+                </p>
+                <p class="text-slate-800">
+                  Expliquer la différence entre A1 et $A$1, ou donner un exemple
+                  concret où il est nécessaire d utiliser une référence absolue.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tri, filtre et graphique -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                4. Tri, filtrage et graphiques
+              </h3>
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Tri des données
+                  </p>
+                  <p class="text-slate-700">
+                    Permet de réorganiser les lignes selon une colonne (ordre
+                    croissant ou décroissant).
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Filtrage simple et avancé
+                  </p>
+                  <p class="text-slate-700">
+                    Le filtre affiche uniquement les lignes qui respectent
+                    certains critères. Le
+                    <b>filtre élaboré</b> utilise une zone de critères sur la
+                    feuille. :contentReference[oaicite:8]{index=8}
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">Graphiques</p>
+                  <p class="text-slate-700">
+                    Représentent visuellement les données : histogrammes,
+                    courbes, camemberts, etc.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PARTIE 3: SECURITE ET IDENTITE NUMERIQUE -->
+          <section id="partie3" class="space-y-8">
+            <div class="flex items-center justify-between gap-4 flex-wrap mt-4">
+              <h2 class="text-2xl md:text-3xl font-extrabold text-slate-800">
+                Partie 3 · Protéger les données personnelles et la vie privée
+              </h2>
+              <span
+                class="text-xs px-3 py-1 rounded-full bg-amber-100 text-amber-700 font-semibold"
+              >
+                Sécurité et identité numérique
+              </span>
+            </div>
+
+            <!-- Mots de passe -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                1. Créer et gérer des mots de passe sécurisés
+              </h3>
+              <p class="text-sm md:text-base text-slate-700">
+                Un bon mot de passe réduit le risque d attaque par force brute
+                ou par devinette. :contentReference[oaicite:9]{index=9}
+              </p>
+              <div class="grid md:grid-cols-2 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Règles de base
+                  </p>
+                  <ul class="list-disc ml-5 space-y-1 text-slate-700">
+                    <li>Au moins 12 caractères.</li>
+                    <li>
+                      Majuscules, minuscules, chiffres et caractères spéciaux.
+                    </li>
+                    <li>
+                      Mot de passe anonyme (pas de date de naissance, pas de
+                      prénom, etc.).
+                    </li>
+                    <li>Changer régulièrement pour les services sensibles.</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Bonnes pratiques
+                  </p>
+                  <ul class="list-disc ml-5 space-y-1 text-slate-700">
+                    <li>Changer les mots de passe par défaut.</li>
+                    <li>Utiliser un mot de passe différent par service.</li>
+                    <li>
+                      Ne pas noter les mots de passe en clair sur papier
+                      visible.
+                    </li>
+                    <li>
+                      Utiliser un gestionnaire de mots de passe si nécessaire.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- Traces numériques et identité numérique -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                2. Traces numériques, identité numérique et e-réputation
+              </h3>
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Traces numériques
+                  </p>
+                  <p class="text-slate-700">
+                    Informations enregistrées sur l activité d un utilisateur
+                    (cookies, historiques, posts, commentaires, etc.).
+                    :contentReference[oaicite:10]{index=10}
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Identité numérique
+                  </p>
+                  <p class="text-slate-700">
+                    Ensemble des données associées à une personne ou une
+                    organisation sur Internet (profils, publications, photos,
+                    avis, etc.).
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    E-réputation et bad buzz
+                  </p>
+                  <p class="text-slate-700">
+                    Image renvoyée par une personne ou une marque sur Internet.
+                    Un bad buzz est une mauvaise réputation qui se diffuse
+                    rapidement.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Attaques, sécurité, cloud -->
+            <div
+              class="bg-white rounded-2xl shadow-sm border border-slate-100 p-5 md:p-6 space-y-3"
+            >
+              <h3 class="text-xl font-bold text-slate-800">
+                3. Sécurité informatique et sauvegarde dans le cloud
+              </h3>
+              <div class="grid md:grid-cols-3 gap-4 text-sm">
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Attaque informatique
+                  </p>
+                  <p class="text-slate-700">
+                    Exploitation d une faille d un système ou de l utilisateur,
+                    pouvant provoquer vol de données, paralysie, chantage
+                    (ransomware), etc.
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">Phishing</p>
+                  <p class="text-slate-700">
+                    Technique qui consiste à tromper l utilisateur (faux mail,
+                    faux site) pour voler ses identifiants ou ses données
+                    bancaires.
+                  </p>
+                </div>
+                <div>
+                  <p class="font-semibold text-slate-800 mb-1">
+                    Sauvegarde dans le cloud
+                  </p>
+                  <p class="text-slate-700">
+                    Sauvegarde de données sur un serveur distant via Internet
+                    (Google Drive, OneDrive, Dropbox, etc.), pour éviter la
+                    perte en cas de panne locale.
+                  </p>
+                </div>
+              </div>
+              <p class="text-xs mt-2 text-slate-700">
+                Avantages de la sauvegarde en ligne : données accessibles de
+                partout, protégées en cas de panne de l ordinateur, possibilité
+                de partage contrôlé. :contentReference[oaicite:11]{index=11}
+              </p>
+            </div>
+          </section>
+
+          <!-- RECAP -->
+          <section
+            class="bg-slate-900 text-slate-50 rounded-2xl p-5 md:p-6 flex flex-col md:flex-row gap-6 items-start md:items-center"
+          >
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-extrabold mb-2">
+                Résumé pour les examens CTN
+              </h2>
+              <ul class="list-disc ml-5 space-y-2 text-sm md:text-base">
+                <li>
+                  Bien maîtriser les mots clés de la programmation (algorithme,
+                  types, structures, tableau).
+                </li>
+                <li>
+                  Connaître le vocabulaire d Excel et savoir écrire des formules
+                  simples et des fonctions de base.
+                </li>
+                <li>
+                  Comprendre les principes de sécurité, de mot de passe, de
+                  traces numériques et de sauvegarde.
+                </li>
+              </ul>
+            </div>
+            <div
+              class="bg-slate-800/70 rounded-xl p-4 text-xs md:text-sm w-full md:w-64 border border-slate-700"
+            >
+              <p class="font-semibold mb-2 text-emerald-300">Astuce révision</p>
+              <p class="text-slate-200">
+                Transforme chaque sous partie de cette page en fiche papier ou
+                en QCM. Si tu es capable d expliquer chaque notion avec tes
+                propres mots, tu es prêt pour l épreuve écrite.
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="border-t border-slate-200 bg-white">
+        <div
+          class="max-w-6xl mx-auto px-4 py-4 text-center text-xs text-slate-500"
+        >
+          Module CTN - Culture et techniques avancées du numérique · Fiche
+          théorique pour révisions et examens
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
